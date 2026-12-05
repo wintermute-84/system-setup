@@ -1,3 +1,5 @@
+> Full restore runbook (agent-followable) lives in the private vault: `SETUP.md`, with config-as-code in private repo `machine`. This page: manual macOS preferences + app notes.
+
 ![image](assets/screen.jpg)
 
 ### 🚀 Finder
